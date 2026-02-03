@@ -1,7 +1,7 @@
 '''
 made the calc using GUI based by tkinter library
 '''
-print("I made the simple calc using tkinter module ")
+
 import tkinter as tk
 from tkinter import messagebox
 
